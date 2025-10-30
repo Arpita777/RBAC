@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-100 text-gray-900;
+}
+.btn {
+    @apply text-white px-4 py-2 rounded-lg shadow-md transition-all duration-200;
+  }
+  
+  .dark .btn {
+    @apply shadow-gray-800;
+  }
+  
